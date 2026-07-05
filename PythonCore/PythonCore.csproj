@@ -1,0 +1,34 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFrameworks>net452;netstandard2.0</TargetFrameworks>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <LangVersion>latest</LangVersion>
+    <GenerateDocumentationFile>True</GenerateDocumentationFile>
+    
+    <GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+    <PackageId>HTCG.$(MSBuildProjectName)</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Deva</Authors>
+    <Company>HTCG</Company>
+    <Description>Good Good Study, Day Day Up!</Description>
+    <Copyright>Copyright © 2025</Copyright>
+    <RepositoryUrl>https://github.com/hotocg/PythonCore.git</RepositoryUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageProjectUrl>https://github.com/hotocg/PythonCore</PackageProjectUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageTags>python; cpython; c-api; interop; embedding; native; csharp; dotnet; netcore; scripting; automation</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.4" />
+    <PackageReference Include="Microsoft.CSharp" Version="4.7.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\README.md" Pack="true" PackagePath="\" />
+    <None Include="..\LICENSE" Pack="true" PackagePath="\" />
+  </ItemGroup>
+  
+</Project>

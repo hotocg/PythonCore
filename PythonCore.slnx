@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="PythonCore.Test/PythonCore.Test.csproj" />
+  <Project Path="PythonCore/PythonCore.csproj" />
+</Solution>
